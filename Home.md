@@ -1,5 +1,8 @@
 [Welcome to the DLIntro wiki!](https://github.com/barionleg/DLIntro/wiki/Home/)
 
+# [TensorFlow backend calculations are used ](https://barionleg.github.io/DLIntro/DeepLearning_CNN.slides.html#:~:text=Using%20TensorFlow%20backend.)
+
+
 https://barionleg.github.io/DLIntro/DeepLearning_Introduction.slides.html
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f1d8f533-8038-4aba-917d-060be4c5e7bb" />
@@ -19,6 +22,23 @@ Please see a draft of my deep learning book at: http://srdas.github.io/DLBook/
 You can download all the data files here: https://app.box.com/s/n6b7xeuzr86kfxmarmi00ci7zxnvvdya
 
 https://srdas.github.io/
+
+# [... Using TensorFlow backend calculations ](https://barionleg.github.io/DLIntro/DeepLearning_CNN.slides.html#:~:text=Using%20TensorFlow%20backend.)
+
+```
+
+from ._conv import register_converters as _register_converters Using TensorFlow backend.
+
+
+```
+
+from ._conv import register_converters as _register_converters Using TensorFlow backend.
+
+```
+
+
+
+```
 
 
 https://barionleg.github.io/DLIntro/DeepLearning_CNN.slides.html
