@@ -1,6 +1,6 @@
 [Welcome to the DLIntro wiki!](https://github.com/barionleg/DLIntro/wiki/Home/)
 
-# [TensorFlow backend calculations are used ](https://barionleg.github.io/DLIntro/DeepLearning_CNN.slides.html#:~:text=Using%20TensorFlow%20backend.)
+# [TensorFlow backend calculations are used on second frame @barionleg.github.io/DLIntro/DeepLearning_CNN.slides.html ](https://barionleg.github.io/DLIntro/DeepLearning_CNN.slides.html#:~:text=Using%20TensorFlow%20backend.)
 
 
 https://barionleg.github.io/DLIntro/DeepLearning_Introduction.slides.html
